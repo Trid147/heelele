@@ -23,7 +23,7 @@ def extract_metadata(html: str, rules: Dict[str, str]) -> Dict[str, str]:
             pattern = selector.split('regex:', 1)[1]
             match = re.search(pattern, html)
             if match:
-                value = match.group(1) if match.groups else match.group(0)
+                value = match.group(1) if match.groups() else match.group(0)
                 if value.strip():
                     extracted[field] = value
                     

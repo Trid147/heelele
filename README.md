@@ -3,7 +3,7 @@
 
 Heelele is a flexible, asynchronous, console-based Open Source Intelligence tool with a focus on the CIS space.
 
-![heelele](assets/demo.png)
+![heelele](assets/demo.gif)
 
 ## 📃 Summary
 *Fast, configurable username reconnaissance across many platforms.*
@@ -14,6 +14,33 @@ Heelele instantly checks links with username inside existence on widely visited 
 * Retrieve information via asynchronous HTTP GET requests
 * Run on python3
 * Work completely silently
+
+## 📍 Supported Sites
+- vkontakte
+- github
+- telegram
+- odnoklassniki
+- youtube
+- codeforces
+- instagram
+- facebook
+- habr
+- pikabu
+- kwork
+- vc_ru
+- drive2
+- boosty
+- dtf
+- twitter
+- reddit
+- snapchat
+- pinterest
+- threads
+- linkedin
+- tiktok
+- tumblr
+- steam
+- gravatar
 
 ## 🛠️ Installation
 ### With pipx
@@ -70,6 +97,28 @@ heelele --help
 ```
 
 ![heelele](assets/help.png)
+
+## 🤝 Contributing
+
+Contributions are welcome! The easiest way to help is by adding new websites or fixing old ones.
+
+### How to add a new site:
+1. Fork the repository and create a new branch (`git checkout -b add-sitename`).
+2. Open `src/heelele/modules/username/sites.json`.
+3. Add a new entry following the existing format:
+```json
+"example_site": {
+    "url": "https://example.com/{username}",
+    "error_type": "status_code",
+    "extract": {
+        "name": "span.p-name",
+        "bio": "div.p-note",
+        "location": "span.p-label"
+    }
+}
+```
+4. Test your changes locally (`heelele testuser`) to make sure there are no false positives.
+5. Open a **Pull Request**!
 
 ## 📆 Future Roadmap
 * [x] Metadata extraction
