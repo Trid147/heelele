@@ -50,14 +50,16 @@ pipx ensurepath
 source ~/.bashrc
 ```
 
+### With PyPI
+```bash
+pip3 install heelele
+```
+
 ### Updating
 ```bash
 pipx upgrade heelele
-```
-
-### With PyPI *(Coming soon)*
-```bash
-pip3 install heelele
+# or
+pip install --upgrade heelele
 ```
 
 ### From GitHub
