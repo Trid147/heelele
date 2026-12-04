@@ -1,13 +1,11 @@
 
-# 🔎 Heelele - Username Search OSINT Tool
+# Heelele - Username Search OSINT Tool
 
 Heelele is a flexible, asynchronous, console-based Open Source Intelligence tool with a focus on the CIS space.
 
 ![heelele](assets/demo.gif)
 
-## 📃 Summary
-*Fast, configurable username reconnaissance across many platforms.*
-
+## Summary
 Heelele instantly checks links with username inside existence on widely visited CIS sites and returns the results.
 
 **Heelele does:**
@@ -15,34 +13,36 @@ Heelele instantly checks links with username inside existence on widely visited 
 * Run on python3
 * Work completely silently
 
-## 📍 Supported Sites
-- vkontakte
-- github
-- telegram
-- odnoklassniki
-- youtube
-- codeforces
-- instagram
-- facebook
-- habr
-- pikabu
-- kwork
-- vc_ru
-- drive2
-- boosty
-- dtf
-- twitter
-- reddit
-- snapchat
-- pinterest
-- threads
-- linkedin
-- tiktok
-- tumblr
-- steam
-- gravatar
+## Supported Sites
+| Site | Work | Metadata |
+|:----:|:----:|:--------:|
+|VKontakte|Yes|Yes|
+|GitHub|Yes|Yes|
+|Telegram|Yes|Yes|
+|Odnoklassniki|Yes|Yes|
+|YouTube|Yes|Yes|
+|Codeforces|Yes|Yes|
+|Instagram|No|No|
+|Facebook|No|No|
+|Habr|Yes|Yes|
+|Pikabu|Yes|Yes|
+|Kwork|Yes|Yes|
+|VC RU|Yes|Yes|
+|Drive2|Yes|Yes|
+|Boosty|Yes|Yes|
+|DTF|Yes|Yes|
+|Twitter|Yes|No|
+|Reddit|No|Yes|
+|Snapchat|Yes|Yes|
+|Pinterest|Yes|Yes|
+|Threads|No|Yes|
+|Linkedin|Yes|Yes|
+|TikTok|Yes|Yes|
+|Tumblr|Yes|Yes|
+|Steam|Yes|Yes|
+|Gravatar|Yes|Yes|
 
-## 🛠️ Installation
+## Installation
 ### With pipx
 ```bash
 pipx install git+https://github.com/trid147/heelele.git
@@ -65,12 +65,12 @@ pip install --upgrade heelele
 ### From GitHub
 ```bash
 git clone https://github.com/trid147/heelele.git
+cd heelele
+python3 -m venv .venv
+source .venv/bin/activate
 ```
 
-## 🚀 Quick start
-Only Terminal and Python 3.10+ needed to start Heelele.
-
-## 🔰 Command example
+## Command example
 
 ### Basic scan
 ```bash
@@ -100,7 +100,7 @@ heelele --help
 
 ![heelele](assets/help.png)
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! The easiest way to help is by adding new websites or fixing old ones.
 
@@ -122,7 +122,7 @@ Contributions are welcome! The easiest way to help is by adding new websites or 
 4. Test your changes locally (`heelele testuser`) to make sure there are no false positives.
 5. Open a **Pull Request**!
 
-## 📆 Future Roadmap
+## Future Roadmap
 * [x] Metadata extraction
 * [x] Structured output formats
 * [x] Proxy & Tor support
@@ -130,5 +130,7 @@ Contributions are welcome! The easiest way to help is by adding new websites or 
 * [ ] Cyrillic-to-Latin transliteration
 * [ ] Phone number module
 
-## ⚠️ Disclaimer
-This tool is intended strictly for educational purposes, authorized security research, and lawful OSINT investigations using publicly available data.
+## License
+[MIT](LICENSE)
+
+Educational purposes only.
