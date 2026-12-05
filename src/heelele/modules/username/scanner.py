@@ -36,10 +36,11 @@ async def check_site(client: httpx.AsyncClient, semaphore: asyncio.Semaphore, si
     url = site_data['url'].format(username=username)
     error_type = site_data.get('error_type', 'status_code')
     real_url = site_data.get('real_url', None)
+    custom_headers = site_data.get('headers', None)
 
     async with semaphore:
         try:
-            response = await client.get(url, follow_redirects=True)
+            response = await client.get(url, headers=custom_headers, follow_redirects=True)
 
             if response.status_code != 200:
                 return None

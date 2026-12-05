@@ -1,6 +1,11 @@
 
 # Heelele - Username Search OSINT Tool
 
+[![PyPI version](https://img.shields.io/pypi/v/heelele.svg)](https://pypi.org/project/heelele/)
+[![Python versions](https://img.shields.io/pypi/pyversions/heelele.svg)](https://pypi.org/project/heelele/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/Trid147/heelele.svg)](https://github.com/Trid147/heelele/stargazers)
+
 Heelele is a flexible, asynchronous, console-based Open Source Intelligence tool with a focus on the CIS space.
 
 ![heelele](assets/demo.gif)
@@ -22,8 +27,8 @@ Heelele instantly checks links with username inside existence on widely visited 
 |Odnoklassniki|Yes|Yes|
 |YouTube|Yes|Yes|
 |Codeforces|Yes|Yes|
-|Instagram|No|No|
-|Facebook|No|No|
+|Instagram|Yes|Yes|
+|Facebook|Yes|Yes|
 |Habr|Yes|Yes|
 |Pikabu|Yes|Yes|
 |Kwork|Yes|Yes|
@@ -31,11 +36,11 @@ Heelele instantly checks links with username inside existence on widely visited 
 |Drive2|Yes|Yes|
 |Boosty|Yes|Yes|
 |DTF|Yes|Yes|
-|Twitter|Yes|No|
-|Reddit|No|Yes|
+|Twitter|Yes|Yes|
+|Reddit|Yes|Yes|
 |Snapchat|Yes|Yes|
 |Pinterest|Yes|Yes|
-|Threads|No|Yes|
+|Threads|Yes|Yes|
 |Linkedin|Yes|Yes|
 |TikTok|Yes|Yes|
 |Tumblr|Yes|Yes|
@@ -115,7 +120,8 @@ Contributions are welcome! The easiest way to help is by adding new websites or 
     "extract": {
         "name": "span.p-name",
         "bio": "div.p-note",
-        "location": "span.p-label"
+        "location": "span.p-label",
+        "avatar": "meta:og:image"
     }
 }
 ```
@@ -126,7 +132,7 @@ Contributions are welcome! The easiest way to help is by adding new websites or 
 * [x] Metadata extraction
 * [x] Structured output formats
 * [x] Proxy & Tor support
-* [ ] Avatar hash matching
+* [x] Avatar hash matching
 * [ ] Cyrillic-to-Latin transliteration
 * [ ] Phone number module
 

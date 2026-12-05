@@ -19,6 +19,7 @@ def extract_metadata(html: str, rules: Dict[str, str]) -> Dict[str, str]:
                     value = content.strip()
                     if value:
                         extracted[field] = value
+
         elif selector.startswith('regex:'):
             pattern = selector.split('regex:', 1)[1]
             match = re.search(pattern, html)
@@ -30,8 +31,12 @@ def extract_metadata(html: str, rules: Dict[str, str]) -> Dict[str, str]:
         else:
             node = tree.css_first(selector)
             if node:
-                value = node.text(strip=True)
-                if value:
-                    extracted[field] = value
+                #this stuff is especially for particular image hashes
+                if node.tag == 'img' and node.attributes.get('src'):
+                    extracted[field] = node.attributes['src'].strip() #type: ignore
+                else:
+                    value = node.text(strip=True)
+                    if value:
+                        extracted[field] = value
 
     return extracted

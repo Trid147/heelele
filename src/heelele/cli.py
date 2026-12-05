@@ -7,6 +7,7 @@ from colorama import Fore, init
 from pathlib import Path
 from heelele.modules.username.scanner import scan_username, get_current_ip, detect_tor_proxy
 from heelele.modules.username.mutations import generate_variations
+from heelele.modules.username.avatar import match_avatars
 from heelele.core.exporter import export_results
 from heelele.core.banner import print_banner
 
@@ -23,6 +24,7 @@ async def main():
     parser.add_argument('-d', '--deep', action='store_true', help='Enables deep scan with mutations')
     parser.add_argument('-o', '--output', help='Saves found results to a file')
     parser.add_argument('-m', '--metadata', action='store_true', help='Outputs web page metadata')
+    parser.add_argument('-a', '--avatars', action='store_true', help='Compare profile avatars via perceptual hashing')
     args = parser.parse_args()
     
     if not args.no_banner:
@@ -82,20 +84,36 @@ async def main():
         sys.stdout.write(f'\r{Fore.CYAN}[{char}] Scanning: {completed}/{total} ({percent}%) | Found: {Fore.GREEN}{found_count}')
         sys.stdout.flush()
 
-    found_profiles = await scan_username(targets, on_progress=show_progress, extract=args.metadata, proxy=proxy_url)
+    should_extract = args.metadata or args.avatars or bool(args.output)
+    found_profiles = await scan_username(targets, on_progress=show_progress, extract=should_extract, proxy=proxy_url)
+
     print('\n' + Fore.GREEN + 'Results:')
 
     if not found_profiles:
         print(Fore.CYAN + 'Nothing found.')
-    else:
-        for item in found_profiles:
-            print(f'{Fore.CYAN}[+] {item['site']} ({Fore.YELLOW}{item['username']}{Fore.CYAN}): {item['url']}')
-            if args.metadata:
-                for k, v in item.get('metadata', {}).items():
-                    print(f'    {Fore.YELLOW}↳ {k.capitalize()}: {Fore.WHITE}{v}')
-        if args.output:
-            saved_fmt = export_results(found_profiles, args.output, args.format)
-            print(f'\n{Fore.YELLOW} Saved {len(found_profiles)} results to {args.output} ({saved_fmt})')
+        return
+
+    for item in found_profiles:
+        print(f'{Fore.CYAN}[+] {item['site']} ({Fore.YELLOW}{item['username']}{Fore.CYAN}): {item['url']}')
+        if args.metadata:
+            for k, v in item.get('metadata', {}).items():
+                if k == 'avatar': continue #made cause raw avatar links can be really vast
+                print(f'    {Fore.YELLOW}↳ {k.capitalize()}: {Fore.WHITE}{v}')
+
+    if args.avatars:
+        print(f'\n{Fore.YELLOW}[*] Comparing profile avatars...')
+        matches = await match_avatars(found_profiles, proxy=proxy_url)
+        if not matches:
+            print(Fore.CYAN + 'No matching avatars found.')
+        else:
+            print(Fore.GREEN + 'Matching avatars detected:')
+            for index, group in enumerate(matches, 1):
+                sites_str = ' == '.join(f'{match['site']} ({match['username']})' for match in group)
+                print(f'  {Fore.MAGENTA}[Match #{index}] {Fore.WHITE}{sites_str}')
+
+    if args.output:
+        saved_fmt = export_results(found_profiles, args.output, args.format)
+        print(f'\n{Fore.YELLOW} Saved {len(found_profiles)} results to {args.output} ({saved_fmt})')
 
 #pyproject.toml specifies on this function only
 def entry_point():

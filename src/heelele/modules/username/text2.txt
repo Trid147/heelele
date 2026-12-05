@@ -1,0 +1,52 @@
+    <!DOCTYPE html>
+    <html lang="en-US" class="theme-beta minimal" dir="ltr" device="desktop">
+      <head>
+        <title>Reddit - The heart of the internet</title>
+        
+        <link rel="canonical" href="https://www.reddit.com/user/sh4rk_parrotsec123/"> <meta name="bingbot" content="noarchive">
+        
+        
+        
+        
+  <link href="https://www.redditstatic.com/shreddit/assets/favicon/64x64.png" rel="icon" sizes="64x64">
+  <link href="https://www.redditstatic.com/shreddit/assets/favicon/128x128.png" rel="icon" sizes="128x128">
+  <link href="https://www.redditstatic.com/shreddit/assets/favicon/192x192.png" rel="icon" sizes="192x192">
+  <link href="https://www.redditstatic.com/shreddit/assets/favicon/76x76.png" rel="apple-touch-icon" sizes="76x76">
+  <link href="https://www.redditstatic.com/shreddit/assets/favicon/120x120.png" rel="apple-touch-icon" sizes="120x120">
+  <link href="https://www.redditstatic.com/shreddit/assets/favicon/152x152.png" rel="apple-touch-icon" sizes="152x152">
+  <link href="https://www.redditstatic.com/shreddit/assets/favicon/180x180.png" rel="apple-touch-icon" sizes="180x180">
+
+        
+        <link rel="manifest" href="https://www.redditstatic.com/shreddit/assets/favicon/manifest.json">
+      
+        
+      </head>
+      <body>
+  <!-- routable page start -->
+    
+    <shreddit-activated-feature-meta></shreddit-activated-feature-meta>
+  <shreddit-page-meta complete>
+    <template>
+      <shreddit-app-attrs serverRenderId="e26b601e-2c07-44a5-b2ae-965411e358bc" routeName="profile_overview" routeType="" pageType="profile_overview" referrer-type="other" external-referrer-type="direct" app-name="web3x" experience-tier="standard" microapp-name="crawler" microapp-pool="main" correlation-id="adaf7de0-df8a-40ab-bf59-3c54994b2788" feed-correlation-id="e9cb0d40-e921-4cd0-8fb0-489530549d89" seeker-session="false" auto-refresh-mode="on_fetch">
+      </shreddit-app-attrs>
+      <shreddit-good-visit-tracker-attrs pageType="profile_overview" referrerType="other">
+      </shreddit-good-visit-tracker-attrs>
+      <shreddit-seo-good-visit-tracker-attrs referrer-type="other" page-type="profile_overview">
+            </shreddit-seo-good-visit-tracker-attrs>
+    </template>
+  </shreddit-page-meta> <faceplate-loader name="Profile_zWGMZG" src="concat:_fpCs_grfh,_Hzl32sYoM,-Hu41vEGJL,0Wmgp-endr,1fEDznT1Od,3cm5en4p8E,59QPjm25nB,5p7sd4jPQy,61eQa4XO2u,6GIMriG7tt,9BsTTK3XnF,9JXUukGBF5,a97Yxzcvg9,aX_Nkpmd-Q,B_Ul6eyj26,B-b8GaG-Jz,B0VSIfPTFN,B1CEt9wtT8,B1fripdWez,B2jEpJZvml,B3BnSwpJzc,B4QVYQRrF9,B4sBc8eu7B,B4yJToR0Vu,B5jYhFheCK,B6lVXoO-EN,B6TDq_FK3N,B9sJGnj5le,Baj62MhQND,BaWPG06oAm,BcEzjqEBrJ,BCXOlPG1wa,bdgnTOqlSr,BDh9pJteZK,BE1NOhMvs6,BeK4TBXO6C,BEKI0olRoM,BFFjrPtvEB,BfPibW9XCr,BgdyJ8Z2do,BGPuETY0cX,Bha1alMWHI,BKqub9RtHK,BLgyCIciV3,BlLG8fJ1jr,BNTS8TrV-M,BNYyKOQ1_l,BOLfaNBUJD,BOWLiPmE5J,BPcRZHZauI,BpCvC9qgxV,BR7k1oqQeO,BS7W2iCqIz,BSwZhViGYc,Btu7C43N4u,Bu3VwAjR-a,BVo2jafbmH,BWDHZKjYPL,BWfOKF-ui4,BwoTAEQNSJ,Bz-r7quztm,C_NBjroV4G,C-5yZVt7Rv,C-Gtm1AJ2f,C1U9kV6vTB,C2m6cq0Eyc,C3weSjVDRi,C3XBcCuGrX,C5E37DS5Gq,C5sAXmts4I,C5YBFYmXH3,C6m4Jo5fgF,C6tOhaRTjX,C6ZryCLR2c,C8CsTkcpNt,C9oo3fHnzd,CaK-eqUXny,CAQerY6BnA,CawgeHEIdv,CB2au9EgSB,CCh1uTxfOh,Cd8z8eVhqP,CDdoHYy4Tn,CDid1QSKCQ,CdZstxtEy_,CeARvvKhVb,CeInXegFBm,CETEQQq5UB,CflvfM3hYu,CGKRW6U00N,CGlXY58SuC,CgpQcAekc7,CiMLQZq5m9,CJBhxktsQB,CjDJJxgZmG,CJgCXDmCA2,CJJudDBe9w,CKsnd2zlsY,CkxRnJsEhx,Clpr7VHDSY,CMkYDHQ54P,CnaSMMWche,CnxJMjxWBl,CoGDUiRl_6,CPl6CFi4Do,CPlzNpIiXl,CQ5voUfzBO,CqBnlNXAcU,CQXrZQGwrV,CqZ3Lak2iN,CR-ajUtLlj,CRanlcSv3D,Cs1Hvhazmo,CSDQ-o7khP,CSg09svR9N,CswsmEdcla,CU_IR2_HKi,CUBw6KGbnA,CUl3RCFzd_,CUrq8BC0uV,CX_SA_N2op,cxcXpoaYRe,CXZje2__q9,CY-Xt0vlGe,CYhIgtEAdK,CYxIrFEeMj,CZDM-pD7fU,CzzstMW_lO,D_EWLPN03L,D-GioX7o1W,D-GX5g52aF,D1n-UVELNB,D1ouxKrXYa,D2awqb1W-2,D4bbbRp2gI,D4EGk88R0o,D74rJFkMJq,D7Y1ElruYY,DC2j-VVFPH,DCamPvZ-x2,DcgGNmwzUz,DcX2xL9hcd,DdU2QOqSZO,DErJhEA0KN,dF5pXjlWZ0,DFo3wQDSBW,DfqVbjkR9b,DgHv-PWE4b,DGPisoaFEk,Dhx1QZLWN8,DhXFkrAOVA,DI7vRPLJqH,DiDYKV4doL,DJcDzBw0dr,DjEyyqcLtd,DjjM_20_RR,DL0qj35sCA,DmEaIbzN2u,Dmk38wb0TU,DnUTNzrchD,Doa5HPXzqQ,Dogam0dI6g,DoRPhWVC1w,DpJ-5l8jiW,DpoQIrd5vD,Dq41Goi7Gc,DQd0MJd-Hr,DqI7SRM4tb,DRXRxpB4Jx,Ds1CNqaJ5D,DsZ6qIH68m,DteRU6DmNW,DtRpOKsxmp,DTy2yHOfZu,DUSfnEuqxn,DvdKJjkbcf,Dvnh1p4qI8,DVx3y6zLVr,DWAL0rB6WO,DX-8JRTyzo,Dx2fbO3Un4,Dx89mSjnly,Dy3ZoovZLc,Dyg3q1gB6W,f3h2Cgcu_m,FA75VNpFLb,fmlyTTEJsB,fTvRxHiD3M,fzUOwthC-m,GmuTbYwN5c,GsuFVkuWoQ,hufm839a5K,Ihg1dRsYiX,ivl8i2Tj5N,IxF65i5o9S,Jm6E3pBBHR,K5nL6G9-n2,kn-QNXLI2E,KR3w2hUryn,lLOsigKbFr,LsagAnUiNZ,MQXoQ5kCg3,npmvlg7cJw,ozbFcLkfhm,P8mw6uDMV2,PkX690ZWUH,PPBQSIuDpe,PsCd1k-hYI,pyDCYgMam_,TVT2rRQaRj,U8-sMi-SA0,VI8gL8hyXQ,W-xSHjdmSF,Wf8-20x-Ep,WSfYrn0iEp,xLYJjVBdq-,YG_h4ZlaiS,ypc3MrVNrz,ZXhjyT8cot" loading="eager" data-prefix="en-US/">
+    
+        <script nonce="5c4M1QSKyTApPFgCMW1cs-nE">
+          (() => {
+SML.load(["_fpCs_grfh","_Hzl32sYoM","-Hu41vEGJL","0Wmgp-endr","1fEDznT1Od","3cm5en4p8E","59QPjm25nB","5p7sd4jPQy","61eQa4XO2u","6GIMriG7tt","9BsTTK3XnF","9JXUukGBF5","a97Yxzcvg9","aX_Nkpmd-Q","B_Ul6eyj26","B-b8GaG-Jz","B0VSIfPTFN","B1CEt9wtT8","B1fripdWez","B2jEpJZvml","B3BnSwpJzc","B4QVYQRrF9","B4sBc8eu7B","B4yJToR0Vu","B5jYhFheCK","B6lVXoO-EN","B6TDq_FK3N","B9sJGnj5le","Baj62MhQND","BaWPG06oAm","BcEzjqEBrJ","BCXOlPG1wa","bdgnTOqlSr","BDh9pJteZK","BE1NOhMvs6","BeK4TBXO6C","BEKI0olRoM","BFFjrPtvEB","BfPibW9XCr","BgdyJ8Z2do","BGPuETY0cX","Bha1alMWHI","BKqub9RtHK","BLgyCIciV3","BlLG8fJ1jr","BNTS8TrV-M","BNYyKOQ1_l","BOLfaNBUJD","BOWLiPmE5J","BPcRZHZauI","BpCvC9qgxV","BR7k1oqQeO","BS7W2iCqIz","BSwZhViGYc","Btu7C43N4u","Bu3VwAjR-a","BVo2jafbmH","BWDHZKjYPL","BWfOKF-ui4","BwoTAEQNSJ","Bz-r7quztm","C_NBjroV4G","C-5yZVt7Rv","C-Gtm1AJ2f","C1U9kV6vTB","C2m6cq0Eyc","C3weSjVDRi","C3XBcCuGrX","C5E37DS5Gq","C5sAXmts4I","C5YBFYmXH3","C6m4Jo5fgF","C6tOhaRTjX","C6ZryCLR2c","C8CsTkcpNt","C9oo3fHnzd","CaK-eqUXny","CAQerY6BnA","CawgeHEIdv","CB2au9EgSB","CCh1uTxfOh","Cd8z8eVhqP","CDdoHYy4Tn","CDid1QSKCQ","CdZstxtEy_","CeARvvKhVb","CeInXegFBm","CETEQQq5UB","CflvfM3hYu","CGKRW6U00N","CGlXY58SuC","CgpQcAekc7","CiMLQZq5m9","CJBhxktsQB","CjDJJxgZmG","CJgCXDmCA2","CJJudDBe9w","CKsnd2zlsY","CkxRnJsEhx","Clpr7VHDSY","CMkYDHQ54P","CnaSMMWche","CnxJMjxWBl","CoGDUiRl_6","CPl6CFi4Do","CPlzNpIiXl","CQ5voUfzBO","CqBnlNXAcU","CQXrZQGwrV","CqZ3Lak2iN","CR-ajUtLlj","CRanlcSv3D","Cs1Hvhazmo","CSDQ-o7khP","CSg09svR9N","CswsmEdcla","CU_IR2_HKi","CUBw6KGbnA","CUl3RCFzd_","CUrq8BC0uV","CX_SA_N2op","cxcXpoaYRe","CXZje2__q9","CY-Xt0vlGe","CYhIgtEAdK","CYxIrFEeMj","CZDM-pD7fU","CzzstMW_lO","D_EWLPN03L","D-GioX7o1W","D-GX5g52aF","D1n-UVELNB","D1ouxKrXYa","D2awqb1W-2","D4bbbRp2gI","D4EGk88R0o","D74rJFkMJq","D7Y1ElruYY","DC2j-VVFPH","DCamPvZ-x2","DcgGNmwzUz","DcX2xL9hcd","DdU2QOqSZO","DErJhEA0KN","dF5pXjlWZ0","DFo3wQDSBW","DfqVbjkR9b","DgHv-PWE4b","DGPisoaFEk","Dhx1QZLWN8","DhXFkrAOVA","DI7vRPLJqH","DiDYKV4doL","DJcDzBw0dr","DjEyyqcLtd","DjjM_20_RR","DL0qj35sCA","DmEaIbzN2u","Dmk38wb0TU","DnUTNzrchD","Doa5HPXzqQ","Dogam0dI6g","DoRPhWVC1w","DpJ-5l8jiW","DpoQIrd5vD","Dq41Goi7Gc","DQd0MJd-Hr","DqI7SRM4tb","DRXRxpB4Jx","Ds1CNqaJ5D","DsZ6qIH68m","DteRU6DmNW","DtRpOKsxmp","DTy2yHOfZu","DUSfnEuqxn","DvdKJjkbcf","Dvnh1p4qI8","DVx3y6zLVr","DWAL0rB6WO","DX-8JRTyzo","Dx2fbO3Un4","Dx89mSjnly","Dy3ZoovZLc","Dyg3q1gB6W","f3h2Cgcu_m","FA75VNpFLb","fmlyTTEJsB","fTvRxHiD3M","fzUOwthC-m","GmuTbYwN5c","GsuFVkuWoQ","hufm839a5K","Ihg1dRsYiX","ivl8i2Tj5N","IxF65i5o9S","Jm6E3pBBHR","K5nL6G9-n2","kn-QNXLI2E","KR3w2hUryn","lLOsigKbFr","LsagAnUiNZ","MQXoQ5kCg3","npmvlg7cJw","ozbFcLkfhm","P8mw6uDMV2","PkX690ZWUH","PPBQSIuDpe","PsCd1k-hYI","pyDCYgMam_","TVT2rRQaRj","U8-sMi-SA0","VI8gL8hyXQ","W-xSHjdmSF","Wf8-20x-Ep","WSfYrn0iEp","xLYJjVBdq-","YG_h4ZlaiS","ypc3MrVNrz","ZXhjyT8cot"], 'en-US/', 'auto');
+})();
+        </script>
+      
+  </faceplate-loader><p>Your user agent facebookexternalhit/1.1 (+http://facebook.com) has been identified as a social crawler. If this is not the
+      case, please
+      <a href="https://reddithelp.com/hc/requests/new?ticket_form_id=360000644872">submit a bug report</a></p><!-- routable page end --><faceplate-perfmetric-collector endpoint="/svc/shreddit/perfMetrics" page-load-vitals>
+     <data value="first-contentful-paint"></data> <data value="time-to-first-byte"></data> <data value="largest-contentful-paint"></data> <data value="cumulative-layout-shift"></data>
+  </faceplate-perfmetric-collector> 
+      </body>
+
+      </html><suspense-execute-deferred-scripts nonce="5c4M1QSKyTApPFgCMW1cs-nE"></suspense-execute-deferred-scripts>

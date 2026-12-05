@@ -6,7 +6,8 @@
             "name": "regex:\"method\":\"users\\.get\"[\\s\\S]*?\"first_name\":\"([^\"]+)",
             "last_name": "regex:\"method\":\"users\\.get\"[\\s\\S]*?\"last_name\":\"([^\"]+)",
             "bio": "regex:\"method\":\"users\\.get\"[\\s\\S]*?\"owner_state\":\\{[^}]*?\"description\":\"([^\"]+)",
-            "location": "regex:\"method\":\"users\\.get\"[\\s\\S]*?\"city\":\\{[^}]*?\"title\":\"([^\"]+)"
+            "location": "regex:\"method\":\"users\\.get\"[\\s\\S]*?\"city\":\\{[^}]*?\"title\":\"([^\"]+)",
+            "avatar": "regex:\"method\":\"users\\.get\"[\\s\\S]*?\"avatar\":\\{[^}]*?\"title\":\"([^\"]+)"
         }
     },
     "github": {
@@ -15,7 +16,8 @@
         "extract": {
             "name": "span.p-name",
             "bio": "div.p-note",
-            "location": "span.p-label"
+            "location": "span.p-label",
+            "avatar": "meta:og:image"
         }
     },
     "telegram": {
@@ -24,7 +26,8 @@
         "success_text": "tgme_page_title",
         "extract": {
             "name": "div.tgme_page_title",
-            "description": "div.tgme_page_description"
+            "description": "div.tgme_page_description",
+            "avatar": "meta:og:image"
         }
     },
     "odnoklassniki": {
@@ -32,7 +35,8 @@
         "error_type": "status_code",
         "extract": {
             "name": "span.anonym_user_head_title",
-            "location": "div.anonym_user_head_meta-text"
+            "location": "div.anonym_user_head_meta-text",
+            "avatar": "meta:og:image"
         }
     },
     "youtube": {
@@ -40,7 +44,8 @@
         "error_type": "status_code",
         "extract": {
             "name": "meta:og:title",
-            "bio": "meta:og:description"
+            "bio": "meta:og:description",
+            "avatar": "meta:og:image"
         }
     },
     "codeforces": {
@@ -53,32 +58,53 @@
             "last_name": "regex:\"lastName\":\"([^\"]+)\"",
             "city": "regex:\"city\":\"([^\"]+)\"",
             "country": "regex:\"country\":\"([^\"]+)\"",
-            "rank": "regex:\"rank\":\"([^\"]+)\""
+            "rank": "regex:\"rank\":\"([^\"]+)\"",
+            "avatar": "regex:\"avatar\":\"([^\"]+)\""
         }
     },
     "instagram": {
         "url": "https://www.instagram.com/{username}",
         "error_type": "success_text",
-        "success_text": "og:title"
+        "success_text": "og:title",
+        "extract": {
+            "name": "meta:og:title",
+            "bio": "meta:og:description",
+            "avatar": "meta:og:image"
+        },
+        "headers": {
+            "User-Agent": "facebookexternalhit/1.1 (+http://facebook.com)"
+        }
     },
     "facebook": {
         "url": "https://www.facebook.com/{username}",
         "error_type": "success_text",
-        "success_text": "og:title"
+        "success_text": "og:title",
+        "extract": {
+            "name": "meta:og:title",
+            "bio": "meta:og:description",
+            "avatar": "meta:og:image"
+        },
+        "headers": {
+            "User-Agent": "facebookexternalhit/1.1 (+http://facebook.com)"
+        }
     },
     "habr": {
         "url": "https://habr.com/en/users/{username}",
         "error_type": "status_code",
         "extract": {
-            "karma": "span.tm-votes-lever__score-counter"
+            "name": "a.tm-user-card__name",
+            "karma": "span.tm-votes-lever__score-counter",
+            "avatar": "img.tm-entity-image__pic"
         }
     },
     "pikabu": {
         "url": "https://pikabu.ru/@{username}",
         "error_type": "status_code",
         "extract": {
+            "name": "h1.profile__nick span",
             "about": "span.profile__user-about-content",
-            "information": "div.profile__user-information"
+            "information": "div.profile__user-information",
+            "avatar": "img.avatar__image"
         }
     },
     "kwork": {
@@ -87,7 +113,8 @@
         "extract": {
             "name": "regex:<title>([^,<]+)",
             "role": "regex:<title>[^,<]+,\\s*([^-<]+?)(?:\\s*-|\\s*</title>)",
-            "bio": "meta:description"
+            "bio": "meta:description",
+            "avatar": "meta:og:image"
         }
     },
     "vc_ru": {
@@ -95,7 +122,8 @@
         "error_type": "status_code",
         "extract": {
             "name": "div.subsite-card__name",
-            "description": "div.subsite-card__description"
+            "description": "div.subsite-card__description",
+            "avatar": "meta:og:image"
         }
     },
     "drive2": {
@@ -103,14 +131,16 @@
         "error_type": "status_code",
         "extract": {
             "name": "div.c-user__name",
-            "location": "span[itemprop='address']"
+            "location": "span[itemprop='address']",
+            "avatar": "img.c-user-card__avatar"
         }
     },
     "boosty": {
         "url": "https://boosty.to/{username}",
         "error_type": "status_code",
         "extract": {
-            "name": "div.UserNameWithBadge-scss--module_root_uw55H"
+            "name": "div.UserNameWithBadge-scss--module_root_uw55H",
+            "avatar": "meta:og:image"
         }
     },
     "dtf": {
@@ -118,31 +148,38 @@
         "error_type": "status_code",
         "extract": {
             "name": "div.subsite-card__name",
-            "description": "div.subsite-card__description"
+            "description": "div.subsite-card__description",
+            "avatar": "meta:og:image"
         }
     },
     "twitter": {
         "url": "https://x.com/{username}",
         "error_type": "status_code",
         "extract": {
-            "name": "span.css-1jxf684"
+            "name": "meta:twitter:title",
+            "description": "meta:twitter:description",
+            "avatar": "meta:og:image"
         }
     },
     "reddit": {
-        "url": "https://reddit.com/user/{username}/about.json",
-        "real_url": "https://reddit.com/user/{username}",
-        "error_type": "error_text",
-        "error_text": "\"error\":\"404\"",
+        "url": "https://reddit.com/user/{username}",
+        "error_type": "success_text",
+        "success_text": "og:description",
         "extract": {
-            "name": "regex:\"subreddit\":\\s*\\{[^}]*\"title\":\\s*\"([^\"]+)\"",
-            "bio": "regex:\"public_description\":\\s*\"([^\"]+)\""
+            "name": "meta:og:title",
+            "bio": "meta:og:description",
+            "avatar": "meta:og:image"
+        },
+        "headers": {
+            "User-Agent": "facebookexternalhit/1.1 (+http://facebook.com)"
         }
     },
     "snapchat": {
         "url": "https://www.snapchat.com/@{username}",
         "error_type": "status_code",
         "extract": {
-            "name": "meta:og:title"
+            "name": "meta:og:title",
+            "avatar": "meta:og:image"
         }
     },
     "pinterest": {
@@ -151,16 +188,21 @@
         "success_text": "og:title",
         "extract": {
             "name": "meta:og:title",
-            "bio": "meta:og:description"
+            "bio": "meta:og:description",
+            "avatar": "meta:og:image"
         }
     },
     "threads": {
         "url": "https://www.threads.com/@{username}",
-        "error_type": "success_text",
-        "success_text": "og:title",
+        "error_type": "error_text",
+        "error_text": " Log in",
         "extract": {
             "name": "meta:og:title",
-            "bio": "meta:og:description"
+            "bio": "meta:og:description",
+            "avatar": "meta:og:image"
+        },
+        "headers": {
+            "User-Agent": "facebookexternalhit/1.1 (+http://facebook.com)"
         }
     },
     "linkedin": {
@@ -168,7 +210,8 @@
         "error_type": "status_code",
         "extract": {
             "name": "meta:og:title",
-            "bio": "meta:og:description"
+            "bio": "meta:og:description",
+            "avatar": "meta:og:image"
         }
     },
     "tiktok": {
@@ -177,7 +220,8 @@
         "error_type": "success_text",
         "success_text": "\"author_name\":",
         "extract": {
-            "name": "regex:\"author_name\":\"([^\"]+)\""
+            "name": "regex:\"author_name\":\"([^\"]+)\"",
+            "avatar": "meta:og:image"
         }
     },
     "tumblr": {
@@ -185,7 +229,8 @@
         "error_type": "status_code",
         "extract": {
             "title": "meta:og:title",
-            "description": "meta:description"
+            "description": "meta:description",
+            "avatar": "meta:og:image"
         }
     },
     "steam": {
@@ -194,14 +239,16 @@
         "success_text": "actual_persona_name",
         "extract": {
             "name": "span.actual_persona_name",
-            "bio": "meta:description"
+            "bio": "meta:description",
+            "avatar": "div.playerAvatarAutoSizeInner img"
         }
     },
     "gravatar": {
         "url": "https://gravatar.com/{username}",
         "error_type": "status_code",
         "extract": {
-            "name": "meta:og:title"
+            "name": "meta:og:title",
+            "avatar": "meta:og:image"
         }
     }
 }
