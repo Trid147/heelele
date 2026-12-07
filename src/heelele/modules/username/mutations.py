@@ -5,8 +5,6 @@ def generate_variations(username: str) -> List:
     variations = set()
 
     variations.add(base)
-    variations.add(base.lower())
-    variations.add(base.capitalize())
 
     common_affixes = [
         f'{base}_',
@@ -22,6 +20,7 @@ def generate_variations(username: str) -> List:
         f'{base}666',
         f'{base}3310',
         f'{base}_3310',
+        f'{base}.3310',
         f'the_{base}',
         f'real_{base}',
         f'im_{base}',

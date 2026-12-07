@@ -250,5 +250,50 @@
             "name": "meta:og:title",
             "avatar": "meta:og:image"
         }
+    },
+    "profi": {
+        "url": "https://profi.ru/profile/{username}",
+        "error_type": "status_code",
+        "extract": {
+            "name": "meta:og:title",
+            "description": "meta:og:description",
+            "avatar": "meta:og:image"
+        }
+    },
+    "chess": {
+        "url": "https://www.chess.com/member/{username}",
+        "error_type": "status_code",
+        "extract": {
+            "name": "meta:og:title",
+            "avatar": "meta:og:image"
+        }
+    },
+    "gitlab": {
+        "url": "https://gitlab.com/{username}",
+        "error_type": "redirect",
+        "extract": {
+            "name": "meta:og:title",
+            "avatar": "meta:og:image"
+        }
+    },
+    "soundcloud": {
+        "url": "https://soundcloud.com/{username}",
+        "error_type": "status_code",
+        "extract": {
+            "name": "meta:og:title",
+            "location": "meta:og:country-name",
+            "locality": "meta:og:locality",
+            "avatar": "meta:og:image"
+        }
+    },
+    "twitch": {
+        "url": "https://www.twitch.tv/{username}",
+        "error_type": "success_text",
+        "success_text": "{username}",
+        "extract": {
+            "name": "meta:og:title",
+            "description": "meta:description",
+            "avatar": "meta:og:image"
+        }
     }
 }

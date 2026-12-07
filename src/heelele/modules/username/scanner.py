@@ -52,10 +52,10 @@ async def check_site(client: httpx.AsyncClient, semaphore: asyncio.Semaphore, si
                 if str(response.url).rstrip('/') == url.rstrip('/'):
                     found = True
             elif error_type == 'error_text':
-                if site_data['error_text'] not in response.text:
+                if site_data['error_text'].format(username=username) not in response.text:
                     found = True
             elif error_type == 'success_text':
-                if site_data['success_text'] in response.text:
+                if site_data['success_text'].format(username=username) in response.text:
                     found = True
 
             if found:

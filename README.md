@@ -19,33 +19,38 @@ Heelele instantly checks links with username inside existence on widely visited 
 * Work completely silently
 
 ## Supported Sites
-| Site | Work | Metadata |
-|:----:|:----:|:--------:|
-|VKontakte|Yes|Yes|
-|GitHub|Yes|Yes|
-|Telegram|Yes|Yes|
-|Odnoklassniki|Yes|Yes|
-|YouTube|Yes|Yes|
-|Codeforces|Yes|Yes|
-|Instagram|Yes|Yes|
-|Facebook|Yes|Yes|
-|Habr|Yes|Yes|
-|Pikabu|Yes|Yes|
-|Kwork|Yes|Yes|
-|VC RU|Yes|Yes|
-|Drive2|Yes|Yes|
-|Boosty|Yes|Yes|
-|DTF|Yes|Yes|
-|Twitter|Yes|Yes|
-|Reddit|Yes|Yes|
-|Snapchat|Yes|Yes|
-|Pinterest|Yes|Yes|
-|Threads|Yes|Yes|
-|Linkedin|Yes|Yes|
-|TikTok|Yes|Yes|
-|Tumblr|Yes|Yes|
-|Steam|Yes|Yes|
-|Gravatar|Yes|Yes|
+| Site | Work | Metadata | Avatar |
+|:----:|:----:|:--------:|:------:|
+|VKontakte|Yes|Yes|Yes|
+|GitHub|Yes|Yes|Yes|
+|Telegram|Yes|Yes|Yes|
+|Odnoklassniki|Yes|Yes|Yes|
+|YouTube|Yes|Yes|Yes|
+|Codeforces|Yes|Yes|Yes|
+|Instagram|Yes|Yes|Yes|
+|Facebook|Yes|Yes|Yes|
+|Habr|Yes|Yes|Yes|
+|Pikabu|Yes|Yes|Yes|
+|Kwork|Yes|Yes|Yes|
+|VC RU|Yes|Yes|Yes|
+|Drive2|Yes|Yes|Yes|
+|Boosty|Yes|Yes|Yes|
+|DTF|Yes|Yes|Yes|
+|Twitter|Yes|Yes|No|
+|Reddit|Yes|Yes|Yes|
+|Snapchat|Yes|Yes|Yes|
+|Pinterest|Yes|Yes|Yes|
+|Threads|Yes|Yes|Yes|
+|Linkedin|Yes|Yes|No|
+|TikTok|Yes|Yes|No|
+|Tumblr|Yes|Yes|Yes|
+|Steam|Yes|Yes|Yes|
+|Gravatar|Yes|Yes|Yes|
+|Profi|Yes|Yes|Yes|
+|Chess|Yes|Yes|Yes|
+|GitLab|Yes|Yes|Yes|
+|SoundCloud|Yes|Yes|Yes|
+|Twitch|Yes|Yes|Yes|
 
 ## Installation
 ### With pipx
