@@ -295,5 +295,51 @@
             "description": "meta:description",
             "avatar": "meta:og:image"
         }
+    },
+    "shikimori": {
+        "url": "https://shikimori.io/{username}",
+        "error_type": "status_code",
+        "extract": {
+            "register": "regex:на сайте с <span[^>]*title=['\"]([^'\"]+)['\"]",
+            "gender": "regex:<div class=[\"']notice[\"']>.*?<span>(муж\\.|жен\\.)</span>",
+            "age": "regex:<div class=[\"']notice[\"']>.*?<span>(\\d+\\s+(?:год|года|лет))</span>",
+            "avatar": "meta:og:image"
+        }
+    },
+    "lichess": {
+        "url": "https://lichess.org/api/user/{username}",
+        "real_url": "https://lichess.org/@/{username}",
+        "error_type": "status_code",
+        "extract": {
+            "name": "regex:\"username\":\"([^\"]+)\"",
+            "bio": "regex:\"bio\":\"([^\"]+)\"",
+            "location": "regex:\"location\":\"([^\"]+)\""
+        }
+    },
+    "myshows": {
+        "url": "https://myshows.me/{username}",
+        "error_type": "status_code",
+        "extract": {
+            "name": "meta:og:title",
+            "avatar": "meta:og:image"
+        }
+    },
+    "mail ru answers": {
+        "url": "https://otvet.mail.ru/profile/{username}",
+        "error_type": "status_code",
+        "extract": {
+            "name": "meta:og:title",
+            "bio": "meta:og:description",
+            "avatar": "meta:og:image"
+        }
+    },
+    "author_today": {
+        "url": "https://author.today/u/{username}",
+        "error_type": "status_code",
+        "extract": {
+            "name": "meta:og:title",
+            "bio": "meta:og:description",
+            "avatar": "meta:og:image"
+        }
     }
 }

@@ -8,6 +8,7 @@ from pathlib import Path
 from heelele.modules.username.scanner import scan_username, get_current_ip, detect_tor_proxy
 from heelele.modules.username.mutations import generate_variations
 from heelele.modules.username.avatar import match_avatars
+from heelele.modules.username.translit import generate_transliterations
 from heelele.core.exporter import export_results
 from heelele.core.banner import print_banner
 
@@ -19,8 +20,9 @@ async def main():
     parser.add_argument('--wordlist', help='Path to a wordlist file')
     parser.add_argument('--format', choices=['txt', 'json', 'csv'], help='Force output format')
     parser.add_argument('--proxy', help='Proxy URL')
+    parser.add_argument('--tor', action='store_true', help='Route traffic through local Tor SOCKS5 proxy')
+    parser.add_argument('-t', '--translit', action='store_true', help='Transliterate cyrillic username to latin variants')
     parser.add_argument('-q', '--no-banner', action='store_true', help='Hide the startup ASCII banner')
-    parser.add_argument('-t', '--tor', action='store_true', help='Route traffic through local Tor SOCKS5 proxy')
     parser.add_argument('-d', '--deep', action='store_true', help='Enables deep scan with mutations')
     parser.add_argument('-o', '--output', help='Saves found results to a file')
     parser.add_argument('-m', '--metadata', action='store_true', help='Outputs web page metadata')
@@ -67,6 +69,12 @@ async def main():
 
         with open(wordlist, 'r', encoding='utf-8') as file:
             targets.extend(line.strip() for line in file if line.strip())
+
+    if args.translit:
+        expanded = set()
+        for target in targets:
+            expanded.update(generate_transliterations(target))
+        targets = list(expanded)
 
     if args.deep:
         expanded = set()
