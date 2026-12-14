@@ -8,7 +8,7 @@
 
 Heelele is a flexible, asynchronous, console-based Open Source Intelligence tool with a focus on the CIS space.
 
-![heelele](assets/demo.gif)
+![heelele](assets/demo.gif?v=2)
 
 ## Summary
 Heelele instantly checks links with username inside existence on widely visited CIS sites and returns the results.
@@ -19,38 +19,8 @@ Heelele instantly checks links with username inside existence on widely visited 
 * Work completely silently
 
 ## Supported Sites
-| Site | Work | Metadata | Avatar |
-|:----:|:----:|:--------:|:------:|
-|VKontakte|Yes|Yes|Yes|
-|GitHub|Yes|Yes|Yes|
-|Telegram|Yes|Yes|Yes|
-|Odnoklassniki|Yes|Yes|Yes|
-|YouTube|Yes|Yes|Yes|
-|Codeforces|Yes|Yes|Yes|
-|Instagram|Yes|Yes|Yes|
-|Facebook|Yes|Yes|Yes|
-|Habr|Yes|Yes|Yes|
-|Pikabu|Yes|Yes|Yes|
-|Kwork|Yes|Yes|Yes|
-|VC RU|Yes|Yes|Yes|
-|Drive2|Yes|Yes|Yes|
-|Boosty|Yes|Yes|Yes|
-|DTF|Yes|Yes|Yes|
-|Twitter|Yes|Yes|No|
-|Reddit|Yes|Yes|Yes|
-|Snapchat|Yes|Yes|Yes|
-|Pinterest|Yes|Yes|Yes|
-|Threads|Yes|Yes|Yes|
-|Linkedin|Yes|Yes|No|
-|TikTok|Yes|Yes|No|
-|Tumblr|Yes|Yes|Yes|
-|Steam|Yes|Yes|Yes|
-|Gravatar|Yes|Yes|Yes|
-|Profi|Yes|Yes|Yes|
-|Chess|Yes|Yes|Yes|
-|GitLab|Yes|Yes|Yes|
-|SoundCloud|Yes|Yes|Yes|
-|Twitch|Yes|Yes|Yes|
+Heelele currently supports **35+ platforms**.
+Full list: [SITES](SITES.md)
 
 ## Installation
 ### With pipx
@@ -92,6 +62,11 @@ heelele superdude -m
 heelele superdude -d -m -o results.json
 ```
 
+### Scan cyrillic username
+```bash
+heelele юра -t
+```
+
 ### Scan with Tor
 ```bash
 # Requires active Tor daemon or Tor Browser
@@ -108,7 +83,7 @@ heelele superdude --proxy http://127.0.0.1:8080
 heelele --help
 ```
 
-![heelele](assets/help.png)
+![heelele](assets/help.png?v=2)
 
 ## Contributing
 
@@ -138,7 +113,7 @@ Contributions are welcome! The easiest way to help is by adding new websites or 
 * [x] Structured output formats
 * [x] Proxy & Tor support
 * [x] Avatar hash matching
-* [ ] Cyrillic-to-Latin transliteration
+* [x] Cyrillic-to-Latin transliteration
 * [ ] Phone number module
 
 ## License
